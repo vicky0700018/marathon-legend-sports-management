@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Frontend-only demo: no server functions, database or Lovable Cloud; all content lives in `src/lib/site-store.ts` (defaults + localStorage). Why: owner's brief forbids any backend.
+- No UI, icon, animation or validation libraries: build with React, Tailwind and native JS; icons are inline SVG in `src/components/icons.tsx`. Why: owner's brief forbids extra dependencies.
+- Default images live in `public/images/` and are referenced by stable `/images/<name>.jpg` paths stored in content. Why: stored content must survive rebuilds and other hosts.
